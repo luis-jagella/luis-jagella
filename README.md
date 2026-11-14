@@ -73,8 +73,12 @@ I currently work primarily with **InterSystems Caché ObjectScript (MUMPS)**, my
 ## GitHub activity
 
 <div align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=luis-jagella&theme=github_dark" alt="Luís Gabriel's GitHub statistics" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=luis-jagella&theme=github_dark" alt="Most used languages across repositories" />
+  <a href="https://github.com/luis-jagella">
+    <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=luis-jagella&theme=github_dark" alt="Luís Gabriel's GitHub statistics" />
+  </a>
+  <a href="https://github.com/luis-jagella?tab=repositories">
+    <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=luis-jagella&theme=github_dark" alt="Most used languages across repositories" />
+  </a>
 </div>
 
 ---
