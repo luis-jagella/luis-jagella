@@ -54,7 +54,7 @@ I currently work primarily with **InterSystems Caché ObjectScript (MUMPS)**, my
 
   | Area | Technologies |
   | :-- | :-- |
-| Backend | Caché ObjectScript/MUMPS, Java, Spring Boot, Quarkus, JPA/Hibernate, REST APIs |
+  | Backend | Caché ObjectScript/MUMPS, Java, Spring Boot, Quarkus, JPA/Hibernate, REST APIs |
   | Frontend | TypeScript, React |
   | Data | PostgreSQL, MySQL |
   | Messaging and observability | Apache Kafka, OpenTelemetry |
