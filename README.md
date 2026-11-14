@@ -68,7 +68,7 @@ I currently work primarily with **InterSystems Caché ObjectScript (MUMPS)**, my
 | [GitFlow Coach](https://github.com/luis-jagella/gitflow-coach) | Spring Boot API that helps teams adopt Git and a standardized workflow. |
 | [User Management API](https://github.com/luis-jagella/user-management-api) | REST API built with Spring Boot, JPA/Hibernate, and MySQL for user management. |
 | [Vai Comigo](https://github.com/luis-jagella/vai-comigo) | An accessible assisted-mobility project for older adults. |
-| [Java Postgraduate Program — Module 03](https://github.com/luis-jagella/java-pos-modulo-03) | Backend notes and projects using Spring Boot, Quarkus, and Kafka. |
+| [Java Postgraduate Program — Module 08](https://github.com/luis-jagella/java-pos-modulo-08) | Infrastructure and cloud computing notes covering Docker, Kubernetes, and AWS. |
 
 ## GitHub activity
 
