@@ -1,90 +1,57 @@
 <div align="center">
 
-  <p><strong>English</strong> · <a href="https://github.com/luis-jagella/luis-jagella/blob/main/README.pt-BR.md">Português (Brasil)</a></p>
+  <h1>Luís Gabriel</h1>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Lu%C3%ADs+Gabriel+%F0%9F%91%8B;Backend+Developer+%7C+Studying+Java;Building+clear%2C+reliable+software." alt="Animated introduction" />
+  <p><strong>Backend Developer</strong> · Caché ObjectScript/MUMPS · Java &amp; Spring Boot</p>
 
-  <br />
-  <br />
+  <p><img width="205" src="https://skillicons.dev/icons?i=java,spring,react,postgres,docker" alt="Java, Spring, React, PostgreSQL, and Docker" /></p>
 
-  <a href="https://www.linkedin.com/in/luisgabriel22">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Backend%20%7C%20Java%20%7C%20Cach%C3%A9%20ObjectScript%2FMUMPS-58A6FF?style=for-the-badge&logo=openjdk&logoColor=white" alt="Focus: Java and Caché ObjectScript/MUMPS backend development" />
-  <img src="https://komarev.com/ghpvc/?username=luis-jagella&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS" alt="Profile views" />
-
-</div>
-
----
-
-## About me
-
-I am a **Backend Developer with 3 years of professional experience**, focused on turning complex business rules into reliable, readable, and maintainable systems.
-
-I currently work primarily with **InterSystems Caché ObjectScript (MUMPS)**, my main professional development language, while deepening my expertise in the **Java and Spring Boot** ecosystem. I hold a degree in **Systems Analysis and Development** from Católica de Santa Catarina and am pursuing a postgraduate degree in **Software Engineering with Java and AI** at UNIPDS.
-
-<details>
-  <summary><strong>What I am building and learning</strong></summary>
-  <br />
-
-  - Backend architecture with **Java, Spring Boot, and Quarkus**;
-  - Asynchronous integrations and event-driven systems with **Kafka**;
-  - Practical **AI** integrations in Java applications;
-  - **MyTasks**, a full-stack platform designed to simplify routines with a scalable Java backend and React frontend;
-  - More productive development workflows with **Linux, WSL2, Ubuntu, and Zsh**.
-</details>
-
-<details>
-  <summary><strong>How I build software</strong></summary>
-  <br />
-
-  I value purposeful code: clear naming, well-defined responsibilities, tests where they matter, and architectural decisions that make software easier to maintain. A good solution should work today and remain understandable tomorrow.
-</details>
-
-## Core stack
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=java,spring,ts,react,postgres,docker,git,linux,bash&perline=9" alt="Java, Spring, TypeScript, React, PostgreSQL, Docker, Git, Linux, and Bash" />
-  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/quarkus/quarkus-original.svg" alt="Quarkus" />
+  <p>
+    <a href="https://www.linkedin.com/in/luisgabriel22">LinkedIn</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/luis-jagella?tab=repositories">Repositories</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/luis-jagella/luis-jagella/blob/main/README.pt-BR.md">Português (Brasil)</a>
+  </p>
 
 </div>
 
-<details>
-  <summary><strong>View tools and technologies</strong></summary>
-  <br />
+## About
 
-  | Area | Technologies |
-  | :-- | :-- |
-  | Backend | Caché ObjectScript/MUMPS, Java, Spring Boot, Quarkus, JPA/Hibernate, REST APIs |
-  | Frontend | TypeScript, React |
-  | Data | PostgreSQL, MySQL |
-  | Messaging and observability | Apache Kafka, OpenTelemetry |
-  | Environment | Linux, Ubuntu, WSL2, Docker, Git, Zsh, Bash |
-</details>
+I'm a backend developer with **3 years of professional experience** turning complex business rules into reliable, maintainable software. I work primarily with **InterSystems Caché ObjectScript (MUMPS)** and build projects in **Java and Spring Boot**.
+
+I graduated in **Systems Analysis and Development** from Católica de Santa Catarina and am pursuing postgraduate studies in **Software Engineering with Java and AI** at UNIPDS. I value clear naming, well-defined responsibilities, and tests that help keep software understandable as it evolves.
 
 ## Featured projects
 
-| Project | Highlight |
+| Project | What it does |
 | :-- | :-- |
-| [GitFlow Coach](https://github.com/luis-jagella/gitflow-coach) | Spring Boot API that helps teams adopt Git and a standardized workflow. |
-| [User Management API](https://github.com/luis-jagella/user-management-api) | REST API built with Spring Boot, JPA/Hibernate, and MySQL for user management. |
-| [Vai Comigo](https://github.com/luis-jagella/vai-comigo) | An accessible assisted-mobility project for older adults. |
-| [Java Postgraduate Program — Module 08](https://github.com/luis-jagella/java-pos-modulo-08) | Infrastructure and cloud computing notes covering Docker, Kubernetes, and AWS. |
+| [**GitFlow Coach**](https://github.com/luis-jagella/gitflow-coach) | A Spring Boot API that helps teams adopt Git and standardize their workflow. |
+| [**User Management API**](https://github.com/luis-jagella/user-management-api) | A REST API for managing users, built with Spring Boot, JPA/Hibernate, and MySQL. |
+| [**Vai Comigo**](https://github.com/luis-jagella/vai-comigo) | An accessible assisted-mobility project for older adults, with support from family members. |
+| [**Java Postgraduate Program · Module 08**](https://github.com/luis-jagella/java-pos-modulo-08) | Infrastructure and cloud computing notes on Docker, Kubernetes, and AWS. |
 
-## GitHub activity
+I'm also building **MyTasks**, a full-stack platform for simplifying routines with a Java backend and React frontend. My studies focus on backend architecture with Spring Boot and Quarkus, event-driven integrations with Kafka, and practical uses of AI in Java.
 
-<div align="center">
-  <a href="https://github.com/luis-jagella">
-    <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=luis-jagella&theme=github_dark" alt="Luís Gabriel's GitHub statistics" />
-  </a>
-  <a href="https://github.com/luis-jagella?tab=repositories">
-    <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=luis-jagella&theme=github_dark" alt="Most used languages across repositories" />
-  </a>
-</div>
+## Technology stack
 
----
+| Area | Technologies |
+| :-- | :-- |
+| Backend | Caché ObjectScript/MUMPS, Java, Spring Boot, Quarkus, JPA/Hibernate, REST APIs |
+| Frontend | TypeScript, React |
+| Data | PostgreSQL, MySQL |
+| Messaging and observability | Apache Kafka, OpenTelemetry |
+| Development environment | Linux, Ubuntu, WSL2, Docker, Git, Zsh, Bash |
 
-<div align="center">
-  <sub>"Building software that is clear, reliable, and genuinely useful."</sub>
-</div>
+<details>
+  <summary>GitHub activity</summary>
+
+  <div align="center">
+    <a href="https://github.com/luis-jagella">
+      <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=luis-jagella&theme=github_dark" alt="Luís Gabriel's GitHub activity statistics" />
+    </a>
+    <a href="https://github.com/luis-jagella?tab=repositories">
+      <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=luis-jagella&theme=github_dark" alt="Most used languages across repositories" />
+    </a>
+  </div>
+</details>
