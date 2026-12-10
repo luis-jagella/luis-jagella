@@ -1,5 +1,7 @@
 <div align="center">
 
+  <p><strong>English</strong> · <a href="https://github.com/luis-jagella/luis-jagella/blob/main/README.pt-BR.md">Português (Brasil)</a></p>
+
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Lu%C3%ADs+Gabriel+%F0%9F%91%8B;Backend+Developer+%7C+Studying+Java;Building+clear%2C+reliable+software." alt="Animated introduction" />
 
   <br />
