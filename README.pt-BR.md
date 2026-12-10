@@ -26,7 +26,7 @@ Sou formado em **Análise e Desenvolvimento de Sistemas** pela Católica de Sant
 
 | Projeto | O que faz |
 | :-- | :-- |
-| [**GitFlow Coach**](https://github.com/luis-jagella/gitflow-coach) | API em Spring Boot que ajuda equipes a adotar o Git e padronizar o fluxo de trabalho. |
+| [**GitFlow Coach**](https://github.com/luis-jagella/gitflow-coach#demo) | API em Spring Boot que ajuda equipes a adotar o Git e padronizar o fluxo de trabalho. |
 | [**User Management API**](https://github.com/luis-jagella/user-management-api) | API REST para gerenciar usuários com Spring Boot, JPA/Hibernate e MySQL. |
 | [**Vai Comigo**](https://github.com/luis-jagella/vai-comigo) | Projeto de mobilidade assistida e acessível para pessoas idosas, com apoio de familiares. |
 | [**Pós-graduação em Java · Módulo 08**](https://github.com/luis-jagella/java-pos-modulo-08) | Anotações de infraestrutura e computação em nuvem com Docker, Kubernetes e AWS. |

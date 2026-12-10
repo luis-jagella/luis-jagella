@@ -26,7 +26,7 @@ I graduated in **Systems Analysis and Development** from Católica de Santa Cata
 
 | Project | What it does |
 | :-- | :-- |
-| [**GitFlow Coach**](https://github.com/luis-jagella/gitflow-coach) | A Spring Boot API that helps teams adopt Git and standardize their workflow. |
+| [**GitFlow Coach**](https://github.com/luis-jagella/gitflow-coach#demo) | A Spring Boot API that helps teams adopt Git and standardize their workflow. |
 | [**User Management API**](https://github.com/luis-jagella/user-management-api) | A REST API for managing users, built with Spring Boot, JPA/Hibernate, and MySQL. |
 | [**Vai Comigo**](https://github.com/luis-jagella/vai-comigo) | An accessible assisted-mobility project for older adults, with support from family members. |
 | [**Java Postgraduate Program · Module 08**](https://github.com/luis-jagella/java-pos-modulo-08) | Infrastructure and cloud computing notes on Docker, Kubernetes, and AWS. |
